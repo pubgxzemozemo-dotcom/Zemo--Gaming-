@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZEMO ESPORTS</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  background: radial-gradient(circle at top, #0a0a0a, #000);
+}
+
+/* Neon glow background */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(120deg, transparent, rgba(0,255,136,0.08), transparent);
+  animation: glow 5s infinite alternate;
+}
+
+@keyframes glow {
+  from { opacity: 0.2; }
+  to { opacity: 0.6; }
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  margin-top: 40px;
+}
+
+h1 {
+  font-size: 42px;
+  letter-spacing: 4px;
+  text-shadow: 0 0 15px #00ff88;
+}
+
+.tagline {
+  color: #00ff88;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* LIVE indicator */
+.live {
+  color: red;
+  font-weight: bold;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.video-box {
+  margin: 20px auto;
+  width: 90%;
+  max-width: 420px;
+  border: 2px solid #00ff88;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0,255,136,0.5);
+  overflow: hidden;
+}
+
+.link {
+  display: block;
+  width: 300px;
+  margin: 15px auto;
+  padding: 16px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  background: linear-gradient(90deg, #003d1f, #00aa55);
+  box-shadow: 0 0 15px rgba(0,255,120,0.4);
+  transition: 0.25s;
+}
+
+.link:hover {
+  transform: scale(1.08);
+  background: linear-gradient(90deg, #00aa55, #00ff88);
+  color: black;
+  box-shadow: 0 0 30px rgba(0,255,120,0.8);
+}
+
+.footer {
+  margin-top: 40px;
+  font-size: 12px;
+  opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>⚡ ZEMO ⚡</h1>
+  <div class="tagline">PUBG MOBILE PRO STREAMER</div>
+  <div class="live">🔴 LIVE NOW</div>
+
+  <!-- Kick Embed Player -->
+  <div class="video-box">
+    <iframe
+      src="https://player.kick.com/zemo"
+      height="720"
+      width="100%"
+      frameborder="0"
+      scrolling="no"
+      allowfullscreen="true">
+    </iframe>
+  </div>
+
+  <a class="link" href="https://kick.com/zemo" target="_blank">💚 WATCH ON KICK</a>
+  <a class="link" href="https://discord.com/users/_zemo92" target="_blank">💬 JOIN DISCORD</a>
+  <a class="link" href="https://www.paypal.me/JovanovicJasmin" target="_blank">💰 SUPPORT / DONATE</a>
+</div>
+
+<div class="footer">
+  © 2026 ZEMO ESPORTS
+</div>
+
+</body>
+</html>
